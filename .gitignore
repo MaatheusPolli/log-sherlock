@@ -38,3 +38,4 @@ coverage/
 # Ignorar OS
 .DS_Store
 Thumbs.db
+docs/post-linkedin.md
