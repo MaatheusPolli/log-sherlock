@@ -39,3 +39,6 @@ coverage/
 .DS_Store
 Thumbs.db
 docs/post-linkedin.md
+
+# Documentação interna: não versionar
+docs/
