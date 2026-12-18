@@ -1,8 +1,8 @@
-﻿# LogSherlock — diagnóstico de logs de integração com RAG
+# LogSherlock — diagnóstico de logs de integração com RAG
 
 Analisador de logs de integração ERP ↔ e-commerce. Ele agrupa erros semelhantes, encontra a causa raiz numa base de erros conhecidos (RAG) e sugere a correção **citando o caso de referência**. Quando não há caso compatível, diz isso em vez de inventar.
 
-> 🔨 **Status: em desenvolvimento.** O núcleo está pronto e testado: parse, normalização, redação, base de conhecimento, busca híbrida, agrupamento e diagnóstico com guardrail. A CLI e a API funcionam, a interface web ainda não foi construída, e a avaliação com chamadas reais ao Claude está pendente. Veja o progresso em [planejamento.md](planejamento.md).
+> 🔨 **Status: em desenvolvimento.** O núcleo está pronto e testado: parse, normalização, redação, base de conhecimento, busca híbrida, agrupamento e diagnóstico com guardrail. A CLI, a API e a interface web estão implementadas. A avaliação offline está registrada; a latência do diagnóstico ainda não atingiu a meta. Veja o progresso em [planejamento.md](planejamento.md).
 
 ## O problema
 
@@ -57,7 +57,7 @@ log-sherlock/
 ├── apps/
 │   ├── cli/         comando `sherlock` (commander)
 │   ├── api/         rotas analisar, casos, feedback, métricas
-│   └── web/         React + Vite (em construção)
+│   └── web/         React + Vite
 ├── knowledge-base/  casos conhecidos em Markdown
 ├── tests/           unit, integration (Testcontainers), security (no-leak)
 ├── scripts/         sync-kb-signatures.ts, bench-parse.ts
